@@ -1,5 +1,6 @@
 # Policy-order equivalence across all transition kernels
 
+[![Lean · two-state kernel reversal](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/actions/workflows/pdf.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24572485.svg)](https://doi.org/10.5281/zenodo.24572485)
 
@@ -22,3 +23,7 @@ The paper addresses Skalse and Abate's all-kernel question in Appendix A.7. Thei
 [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Status](STATUS.md)
 
 [Release v1.0.0](https://github.com/DannyExperiments/all-kernel-policy-order-equivalence/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24572485) · [Citation](CITATION.cff)
+
+## Lean verification
+
+For the two advantage numerators 2n−d and 3n−d at a positive-denominator rational kernel probability n/d, Lean characterizes the strict reversal region, proves agreement at both endpoints, and checks opposite signs for n/d = 2/5. The occupancy reduction and the general all-kernel policy-order criterion are proved in the paper. [Lean source and replay](formalization/README.md)
